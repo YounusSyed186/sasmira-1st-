@@ -1,0 +1,13 @@
+[
+  {
+    "asset_id": "machinery-dscn3539",
+    "original": "public/assets/sasmira/machinery/original/DSCN3539.jpg (1920x2560)",
+    "steps": [
+      "1. AI editorial lighting & material clarity enhancement via Nano Banana using DSCN3539.jpg as mandatory reference (preserving Wellknit badge, octagonal housing, knitting cylinder, yarn paths, and overhead creel rings).",
+      "2. Midnight-blue (#101C24) shadow color grading and exterior window glare taming via Python PIL.",
+      "3. Feathered silhouette alpha cutout (DSCN3539-cutout.webp, 164.2 KB) and overhead creel parallax layer (DSCN3539-creel-layer.webp, 91.9 KB).",
+      "4. Independent mobile studio plate crop (hero-machine-640.webp, 49.3 KB)."
+    ],
+    "fidelity_check": "Verified side-by-side against DSCN3539.jpg: mechanical geometry, Wellknit badge, and SASMIRA spec sheet preserved."
+  }
+]

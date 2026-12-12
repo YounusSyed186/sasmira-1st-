@@ -1,0 +1,27 @@
+@import "tailwindcss";
+@import "../styles/tokens.css";
+@import "../styles/typography.css";
+@import "../styles/hero.css";
+@import "../styles/sections.css";
+
+html {
+  background-color: var(--hero-deep-shadow);
+  color: var(--hero-text-primary);
+  font-family: var(--font-manrope), system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: auto;
+  scroll-padding-top: var(--header-height);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: clip;
+  background-color: var(--hero-deep-shadow);
+}
+
+:focus-visible {
+  outline: 1.5px solid var(--archival-ivory);
+  outline-offset: 3px;
+}

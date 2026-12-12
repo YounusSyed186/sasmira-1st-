@@ -1,0 +1,60 @@
+.font-display {
+  font-family: var(--font-instrument-serif), Georgia, serif;
+}
+
+.font-sans-ui {
+  font-family: var(--font-manrope), system-ui, -apple-system, sans-serif;
+}
+
+.font-mono-tech {
+  font-family: var(--font-ibm-plex-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+.hero-heading {
+  font-family: var(--font-instrument-serif), Georgia, serif;
+  font-size: clamp(48px, 12vw, 76px);
+  line-height: 0.9;
+  letter-spacing: -0.035em;
+  font-weight: 400;
+  color: var(--hero-text-primary);
+}
+
+@media (min-width: 768px) {
+  .hero-heading {
+    font-size: clamp(64px, 8.5vw, 108px);
+    line-height: 0.87;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero-heading {
+    font-size: clamp(72px, 7.2vw, 124px);
+    line-height: 0.88;
+  }
+}
+
+@media (min-width: 1600px) {
+  .hero-heading {
+    font-size: clamp(96px, 7vw, 136px);
+    line-height: 0.88;
+  }
+}
+
+.hero-eyebrow {
+  font-family: var(--font-ibm-plex-mono), ui-monospace, monospace;
+  font-size: 11px;
+  line-height: 1.4;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--heritage-stone);
+}
+
+.hero-annotation-label {
+  font-family: var(--font-ibm-plex-mono), ui-monospace, monospace;
+  font-size: 10px;
+  line-height: 1.45;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--titanium-silver);
+}
+

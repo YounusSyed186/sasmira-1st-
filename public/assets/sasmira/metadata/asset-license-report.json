@@ -1,0 +1,11 @@
+{
+  "institution": "SASMIRA (The Synthetic & Art Silk Mills' Research Association)",
+  "source_domain": "https://sasmira.org/",
+  "notes": [
+    "All documentary machinery, campus, and branding assets were retrieved from publicly accessible pages and WordPress Media API on https://sasmira.org/.",
+    "Original files are preserved unmodified under */original/ directories.",
+    "Institutional sign-off should be confirmed before public production launch for all documentary photographs and monochrome logo treatment."
+  ],
+  "documentary_count": 13,
+  "conceptual_generated_count": 3
+}

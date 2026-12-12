@@ -1,0 +1,73 @@
+/* A quiet editorial rhythm between the institutional dark and archival surfaces. */
+#manifesto-destination,
+#laboratories,
+#education,
+#research-journal {
+  background-color: var(--archival-ivory);
+  background-image: linear-gradient(110deg, rgba(237,230,218,.96), rgba(237,230,218,.88)), url('/assets/sasmira/textures/generated/archival-paper.webp');
+  background-position: center;
+  background-size: cover;
+}
+
+#heritage-archive {
+  background-color: #e5ddd0;
+  background-image: linear-gradient(90deg, rgba(229,221,208,.95), rgba(229,221,208,.82)), url('/assets/sasmira/textures/generated/archival-paper.webp');
+  background-size: cover;
+}
+
+#research-atlas,
+#research-applications,
+#institutional-impact,
+#collaboration {
+  background-color: var(--scientific-midnight);
+}
+
+#research-atlas::after,
+#research-applications::after,
+#institutional-impact::after,
+#collaboration::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 80% 30%, rgba(166,181,189,.055), transparent 50%);
+}
+
+#research-applications {
+  background-image: linear-gradient(145deg, #101c24 0%, #203744 52%, #101c24 100%);
+}
+
+#education {
+  background-image: linear-gradient(110deg, rgba(237,230,218,.97), rgba(237,230,218,.86)), url('/assets/sasmira/textures/generated/archival-paper.webp');
+}
+
+#research-journal {
+  background-image: linear-gradient(110deg, rgba(237,230,218,.96), rgba(237,230,218,.9)), url('/assets/sasmira/textures/generated/archival-paper.webp');
+}
+
+.atlas-textile-field {
+  opacity: .8;
+  mask-image: radial-gradient(ellipse 75% 73% at 50% 52%, #000 34%, transparent 100%);
+}
+
+main > section:not(#hero-top) {
+  isolation: isolate;
+}
+
+main > section:not(#hero-top) img {
+  backface-visibility: hidden;
+}
+
+@media (max-width: 767px) {
+  #research-atlas,
+  #research-applications,
+  #institutional-impact,
+  #collaboration {
+    background-image: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .atlas-textile-field { display: none; }
+}

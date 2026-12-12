@@ -1,0 +1,61 @@
+:root {
+  /* Core Institutional Palette */
+  --scientific-midnight: #101C24;
+  --research-blue: #203744;
+  --titanium-silver: #A6B5BD;
+  --heritage-stone: #C4B59D;
+  --archival-ivory: #EDE6DA;
+  --carbon-black: #191B1C;
+
+  /* Extended Surface & Text Tokens */
+  --hero-deep-shadow: #080F14;
+  --deep-shadow: #080F14;
+  --hero-text-primary: #F1EEE6;
+  --warm-white: #F5F1E8;
+  --hero-text-secondary: #B5C0C6;
+  --muted-ivory: #D6CFC3;
+  --technical-muted: #8297A2;
+
+  /* Technical & Structural Hairlines */
+  --technical-line: rgba(166, 181, 189, 0.26);
+  --subtle-border: rgba(237, 230, 218, 0.15);
+  --dark-border: rgba(237, 230, 218, 0.16);
+  --light-border: rgba(25, 27, 28, 0.16);
+  --surface-highlight: rgba(237, 230, 218, 0.06);
+
+  /* Layout Grid */
+  --grid-max-width: 1800px;
+  --grid-margin: 20px;
+  --grid-gap: 24px;
+  --header-height: 72px;
+
+  /* Motion Easing & Rhythm */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-settle: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-micro: 250ms;
+  --duration-transition: 450ms;
+
+  /* Thread Transition Anchor */
+  --thread-exit-x: 50%;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --grid-margin: 36px;
+    --header-height: 80px;
+  }
+}
+
+@media (min-width: 1280px) {
+  :root {
+    --grid-margin: 64px;
+    --header-height: 88px;
+  }
+}
+
+@media (min-width: 1600px) {
+  :root {
+    --grid-margin: 96px;
+    --header-height: 92px;
+  }
+}
